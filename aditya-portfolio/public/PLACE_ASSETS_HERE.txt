@@ -1,0 +1,16 @@
+This folder contains your public assets.
+
+📁 /public
+├── profile.jpg          ← ADD YOUR PHOTO HERE (any square image works)
+├── favicon.ico          ← ADD YOUR FAVICON HERE
+└── cv/
+    └── resume.pdf       ← ADD YOUR RESUME PDF HERE
+
+Steps:
+1. Add a square photo named profile.jpg
+2. Add your resume PDF at cv/resume.pdf
+3. Optionally add a favicon.ico
+
+These files are served at the root URL, e.g.:
+  /profile.jpg  → yoursite.com/profile.jpg
+  /cv/resume.pdf → yoursite.com/cv/resume.pdf
